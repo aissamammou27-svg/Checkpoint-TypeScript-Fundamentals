@@ -1,0 +1,14 @@
+{
+  "name": "checkpoint-typescript-fundamentals",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "test": "npm run build && node --test test.js"
+  },
+  "devDependencies": {
+    "typescript": "^7.1.2"
+  }
+}
